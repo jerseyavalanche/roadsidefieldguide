@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Roadside Field Guide | Orange County, NY</title>
+    <meta
+      name="description"
+      content="A local field guide to wildflowers, weeds, native plants, garden escapees, and roadside ecology in Orange County, New York."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-hero">
+      <nav class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="The Roadside Field Guide home">
+          <span class="brand-mark">✿</span>
+          <span>The Roadside Field Guide</span>
+        </a>
+        <div class="nav-links">
+          <a href="#field-guide">Field Guide</a>
+          <a href="#categories">Categories</a>
+          <a href="#submit">Submit a Bloom</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Orange County, New York</p>
+          <h1>Wildflowers, weeds, and living history from the roadside shoulder.</h1>
+          <p class="hero-text">
+            Identify what is blooming along local roadsides, learn which plants are native,
+            and meet the garden escapees, old farm ghosts, ditch giants, and pollinator
+            highways hiding in plain sight.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#field-guide">Browse the guide</a>
+            <a class="button secondary" href="#submit">Share a sighting</a>
+          </div>
+        </div>
+        <aside class="featured-card" aria-label="Featured bloom">
+          <p class="card-kicker">Featured bloom</p>
+          <h2>Dame’s rocket</h2>
+          <p>
+            The purple roadside flower with a passport problem: fragrant, four-petaled,
+            Eurasian, and often mistaken for native phlox.
+          </p>
+          <ul>
+            <li><strong>Quick ID:</strong> 4 petals, clustered purple / pink / white blooms</li>
+            <li><strong>Status:</strong> Non-native invasive</li>
+            <li><strong>Bloom:</strong> Late spring into early summer</li>
+          </ul>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="search-panel" aria-labelledby="search-title">
+        <div>
+          <p class="eyebrow">Find a flower</p>
+          <h2 id="search-title">What did you see from the car window?</h2>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">Search plants by name, color, status, or note</span>
+          <input id="plant-search" type="search" placeholder="Try “blue”, “native”, “invasive”, “ditch”, or “milkweed”" />
+        </label>
+        <div class="filter-row" aria-label="Plant filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="Native">Native</button>
+          <button class="filter" data-filter="Non-native">Non-native</button>
+          <button class="filter" data-filter="Invasive">Invasive</button>
+          <button class="filter" data-filter="Garden escapee">Garden escapees</button>
+          <button class="filter" data-filter="Wet ditch">Wet ditches</button>
+        </div>
+      </section>
+
+      <section class="section" id="field-guide">
+        <div class="section-heading">
+          <p class="eyebrow">Field guide</p>
+          <h2>Roadside blooms to learn first</h2>
+          <p>
+            A starter set for Orange County roadsides: common, visible, story-rich plants
+            with simple identification clues for non-botanists.
+          </p>
+        </div>
+        <div class="plant-grid" id="plant-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section split" id="categories">
+        <div class="section-heading">
+          <p class="eyebrow">Recurring series</p>
+          <h2>Content buckets for posts, reels, and field notes</h2>
+        </div>
+        <div class="category-grid">
+          <article>
+            <h3>Native Roadside Royalty</h3>
+            <p>Plants that belong here and support local bees, butterflies, birds, and moths.</p>
+          </article>
+          <article>
+            <h3>Pretty But Suspect</h3>
+            <p>Beautiful roadside flowers that are non-native, invasive, or complicated.</p>
+          </article>
+          <article>
+            <h3>Garden Escapees</h3>
+            <p>Old ornamentals that jumped the fence and found the shoulder.</p>
+          </article>
+          <article>
+            <h3>Old Farm Ghosts</h3>
+            <p>Forage crops, pasture plants, and homestead leftovers written in chlorophyll.</p>
+          </article>
+          <article>
+            <h3>Ditch Giants</h3>
+            <p>Wet roadside plants thriving in swales, drainage cuts, and low edges.</p>
+          </article>
+          <article>
+            <h3>Count the Petals</h3>
+            <p>Fast ID tricks: four petals vs. five, umbels vs. clusters, spikes vs. domes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="submit-panel" id="submit">
+        <div>
+          <p class="eyebrow">Community sightings</p>
+          <h2>Submit a bloom, keep exact locations private.</h2>
+          <p>
+            Future versions can collect town, ZIP code, bloom month, color, photo, and roadside
+            habitat—no private addresses required.
+          </p>
+        </div>
+        <form class="sighting-form">
+          <label>
+            Plant or color noticed
+            <input type="text" placeholder="Purple flower, four petals..." />
+          </label>
+          <label>
+            Town / general area
+            <input type="text" placeholder="Goshen, Warwick, Newburgh..." />
+          </label>
+          <label>
+            Roadside habitat
+            <select>
+              <option>Sunny shoulder</option>
+              <option>Wet ditch</option>
+              <option>Field edge</option>
+              <option>Woodland edge</option>
+              <option>Old garden / homestead edge</option>
+            </select>
+          </label>
+          <button class="button primary" type="button">Prototype form</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>The Roadside Field Guide · History with petals. Ecology in the ditch.</p>
+    </footer>
+
+    <template id="plant-card-template">
+      <article class="plant-card">
+        <div class="plant-visual" aria-hidden="true"></div>
+        <div class="plant-content">
+          <div class="plant-topline">
+            <span class="badge status"></span>
+            <span class="badge bloom"></span>
+          </div>
+          <h3></h3>
+          <p class="latin"></p>
+          <p class="description"></p>
+          <dl>
+            <div>
+              <dt>Origin</dt>
+              <dd class="origin"></dd>
+            </div>
+            <div>
+              <dt>Where to look</dt>
+              <dd class="habitat"></dd>
+            </div>
+            <div>
+              <dt>Quick ID</dt>
+              <dd class="id"></dd>
+            </div>
+          </dl>
+          <p class="rating"></p>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
